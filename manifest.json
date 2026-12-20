@@ -1,0 +1,121 @@
+{
+  "ok": true,
+  "schema_version": 3,
+  "embed_dim": 768,
+  "embed_model": "google/siglip2-b16-224 (768-d open-weights two-tower)",
+  "host_kind": "git-repo",
+  "github_repo": "vamsiramakrishnan/dstack-aesthetics-corpus",
+  "branch": "main",
+  "release_tag": "aesthetics-corpus-v2",
+  "release_base_url": "https://raw.githubusercontent.com/vamsiramakrishnan/dstack-aesthetics-corpus/main",
+  "pages_atlas_url": "https://vamsiramakrishnan.github.io/dstack-aesthetics-corpus/",
+  "hf_viewer_shards": [
+    "data/train-00000-of-00001.parquet"
+  ],
+  "created_at_utc": "2026-12-20T06:11:06Z",
+  "commercial_clean_verified": true,
+  "excluded_private_or_nc_rows": 0,
+  "total_styles": 1064,
+  "visual_styles": 1038,
+  "verified_transfer_count": 3,
+  "mean_transfer_fidelity": 0.7011,
+  "family_entropy_bits": 2.954,
+  "sample60_vendi_score": 4.4254,
+  "mean_quality_score": 0.8853,
+  "mean_craft_score": 3.4828,
+  "mean_p_slop": 0.0304,
+  "by_kind": {
+    "blueprint": 666,
+    "sref": 377,
+    "world": 9,
+    "palette": 7,
+    "optical_rig": 5
+  },
+  "by_family": {
+    "printmaking_archival": 255,
+    "material_craft_3d": 243,
+    "photographic_darkroom": 167,
+    "architectural_technical": 97,
+    "scientific_cartographic": 69,
+    "editorial_grid": 62,
+    "packaging_industrial": 48,
+    "cinematic_lighting": 42,
+    "spatial_optical_type": 42,
+    "motion_illustration": 39
+  },
+  "visual_by_family": {
+    "material_craft_3d": 243,
+    "printmaking_archival": 237,
+    "photographic_darkroom": 167,
+    "architectural_technical": 96,
+    "scientific_cartographic": 67,
+    "editorial_grid": 59,
+    "packaging_industrial": 47,
+    "cinematic_lighting": 42,
+    "spatial_optical_type": 42,
+    "motion_illustration": 38
+  },
+  "by_source": {
+    "world-traditions": 339,
+    "nga-cc0": 102,
+    "cma-cc0": 87,
+    "smithsonian-saam": 82,
+    "smithsonian-chndm": 76,
+    "dstack-canon": 60,
+    "smithsonian-chndm-design": 50,
+    "taxonomic-matrix": 46,
+    "smithsonian-nasm": 33,
+    "hf-crello": 27,
+    "smithsonian-fsg": 26,
+    "wellcome-cc0": 24,
+    "loc-artist-posters": 22,
+    "smithsonian-nmah": 16,
+    "loc-fsa-kodachrome": 13,
+    "dstack-exemplar": 11,
+    "visual-essay-world": 9,
+    "loc-wpa-posters": 8,
+    "visual-essay-palette": 7,
+    "loc-habs": 6,
+    "nasa-pd": 5,
+    "loc-maps": 5,
+    "loc-japanese-prints": 5,
+    "dstack-optical-rig": 5
+  },
+  "by_license": {
+    "MIT / Original": 477,
+    "CC0 1.0 (Smithsonian Open Access)": 283,
+    "CC0 1.0 (National Gallery of Art)": 102,
+    "CC0 1.0 (Cleveland Museum of Art)": 87,
+    "Public Domain (Library of Congress)": 53,
+    "CDLA-Permissive-2.0 (cyberagent/crello)": 27,
+    "PDM (Wellcome Collection)": 24,
+    "Public Domain (US Gov / LoC HABS)": 6,
+    "Public Domain (NASA)": 5
+  },
+  "files": {
+    "aesthetics-corpus.parquet": {
+      "bytes": 19791647,
+      "mb": 18.87,
+      "sha256": "6c07485198f40a6b9a4213eb338af6819a3c5882b41ebdc0ed47210454631a17",
+      "url": "https://raw.githubusercontent.com/vamsiramakrishnan/dstack-aesthetics-corpus/main/aesthetics-corpus.parquet"
+    },
+    "aesthetics-corpus-lite.parquet": {
+      "bytes": 8416757,
+      "mb": 8.03,
+      "sha256": "aa39503b5c386f0ae2d304954be0d767fd61793a29a261acf60d330448ca92b4",
+      "url": "https://raw.githubusercontent.com/vamsiramakrishnan/dstack-aesthetics-corpus/main/aesthetics-corpus-lite.parquet"
+    },
+    "aesthetics-lance.tar.gz": {
+      "bytes": 21188589,
+      "mb": 20.21,
+      "sha256": "144a11ac21eb6f0bc1d521d7c5fe769abcd11ab3d38dc3aa41ecf4a50089f454",
+      "url": "https://raw.githubusercontent.com/vamsiramakrishnan/dstack-aesthetics-corpus/main/aesthetics-lance.tar.gz"
+    },
+    "aesthetics-atlas.html": {
+      "bytes": 4587199,
+      "mb": 4.37,
+      "sha256": "1840a60c5147a9993deac96320c49799177bb1b0537f7a9aad662554d1af8b6a",
+      "url": "https://raw.githubusercontent.com/vamsiramakrishnan/dstack-aesthetics-corpus/main/aesthetics-atlas.html"
+    }
+  }
+}
